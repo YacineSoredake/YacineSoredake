@@ -3,6 +3,5 @@
 </p>
 
 <p align="center">
-  <b>I build backend logic, AI features and mobile apps for Algeria and the wider MENA region.</b><br><br>
-  <a href="https://github.com/YacineSoredake/YacineSoredake/issues/new?title=Player+2+joining&body=My+idea%3A+"><b>▶ PRESS START to be player 2</b></a>
+  <b>I build backend logic, AI features and web & mobile apps.</b><br><br>
 </p>
