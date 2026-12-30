@@ -1,43 +1,15 @@
-<h1 align="center">Hi, I'm Blaha Yacine</h1>
+# Hi, I'm Yacine
 
-<p align="center">I build practical products with TypeScript, GitHub automation, and clean UX.</p>
+I build products for Algeria and the wider MENA region.
 
-<p align="center">
-  <a href="https://github.com/YacineSoredake"><img src="https://img.shields.io/badge/GitHub-YacineSoredake-181717?style=for-the-badge&logo=github" /></a>
-  <img src="https://img.shields.io/badge/Profile-developer-0969da?style=for-the-badge" />
-</p>
+- Current role: Full-stack web and mobile developer
+- Status: Building web and mobile apps
+- GitHub: [@YacineSoredake](https://github.com/YacineSoredake)
 
-## Skills
+## Tech stack
 
-- TypeScript
-- React
-- Next.js
-- Node.js
-- PostgreSQL
-- Redis
-- GitHub Actions
+![JavaScript](https://img.shields.io/badge/JavaScript-blue) ![React](https://img.shields.io/badge/React-blue) ![Next.js](https://img.shields.io/badge/Next.js-blue) ![Node.js](https://img.shields.io/badge/Node.js-blue) ![Express](https://img.shields.io/badge/Express-blue) ![MySQL](https://img.shields.io/badge/MySQL-blue) ![Supabase](https://img.shields.io/badge/Supabase-blue) ![Flutter](https://img.shields.io/badge/Flutter-blue) ![Stripe](https://img.shields.io/badge/Stripe-blue) ![Tap Payments](https://img.shields.io/badge/Tap%20Payments-blue)
 
-## Featured Projects
+## Social and contact
 
-- **GitHub Profile Studio** - README, Pages, cards, achievements, OAuth deploy
-- **Automation Worker** - Scheduled GitHub data refresh and growth reports
-- **Card API** - SVG, PNG, and JSON profile cards
-
-## Current Focus
-
-Ship useful open-source tools, improve developer experience, and publish better technical writing.
-
-## GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=YacineSoredake&show_icons=true&hide_border=true" alt="YacineSoredake GitHub stats" />
-</p>
-
-## Contact
-
-- GitHub: https://github.com/YacineSoredake
-- Location: Remote
-
----
-
-<p align="center">Generated with GitHub Profile Studio</p>
+- [GitHub](https://github.com/YacineSoredake)
